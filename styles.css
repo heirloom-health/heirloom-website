@@ -727,7 +727,7 @@
       width: 45%;
       height: 100%;
       object-fit: cover;
-      object-position: 83% 37%;
+      object-position: 50% 46%;
       z-index: -2;
     }
     .testimonials::before {
@@ -1587,7 +1587,7 @@
   .why { padding-block: 40px; }
   .testimonials { padding: clamp(218px, 60vw, 354px) 44px 36px; justify-content: center; }
   .testimonials__inner { width: 100%; max-width: 600px; }
-  .testimonials__bg { width: 100%; height: clamp(295px, 82vw, 480px); object-position: 50% 36%; }
+  .testimonials__bg { width: 100%; height: clamp(295px, 82vw, 480px); object-position: 50% 46%; }
   .testimonials::before {
     height: clamp(296px, 82vw, 481px);
     background: linear-gradient(180deg, transparent 29%, rgb(56 23 26 / 17%) 47%, rgb(56 23 26 / 86%) 71%, #38171a 99%);
